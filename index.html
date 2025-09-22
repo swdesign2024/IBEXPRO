@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>صفحة تحميل تطبيق Ibex Pro</title>
+    <!-- خط "بدر" لتصميم عصري باللغة العربية -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- مكتبة الأيقونات Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web@2.1.1/dist/phosphor.js"></script>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      body {
+        font-family: "Cairo", sans-serif;
+        /* خلفية متدرجة جميلة */
+        background: linear-gradient(to bottom right, #e0f2fe, #f1f5f9);
+      }
+    </style>
+  </head>
+  <body class="min-h-screen flex flex-col items-center">
+    <!-- قسم العنوان الرئيسي (Hero Section) -->
+    <header class="w-full max-w-4xl mx-auto text-center py-20 px-6">
+      <div class="relative w-24 h-24 mx-auto mb-6">
+        <!-- أيقونة أو لوجو التطبيق -->
+        <i
+          class="ph-duotone ph-currency-dollar-circle text-8xl text-blue-600"
+        ></i>
+      </div>
+      <h1 class="text-5xl sm:text-6xl font-extrabold text-gray-900 mb-4">
+        تطبيق Ibex Pro
+      </h1>
+      <p class="text-lg text-gray-700 max-w-2xl mx-auto mb-8">
+        نظام محاسبة شامل لإدارة المبيعات والمشتريات والمخزون والعملاء والموردين.
+        سهل الاستخدام وفعّال ليمنحك التحكم الكامل في أعمالك.
+      </p>
+
+      <!-- زر التحميل الرئيسي -->
+      <a
+        id="download-button"
+        href="https://drive.google.com/uc?export=download&id=1DWhuF6fgkHO_mrAQGAIXaun7bHy0aNso"
+        class="inline-flex items-center justify-center bg-blue-600 text-white font-bold py-4 px-10 rounded-full text-xl shadow-lg hover:bg-blue-700 transition-all duration-300 transform hover:scale-105"
+      >
+        <i class="ph-fill ph-download-simple mr-2 text-2xl"></i>
+        تنزيل التطبيق الآن
+      </a>
+    </header>
+
+    <main
+      class="w-full max-w-6xl mx-auto px-6 py-12 bg-white rounded-2xl shadow-xl -mt-16 z-10"
+    >
+      <!-- قسم الميزات الرئيسية -->
+      <section class="mb-16">
+        <h2 class="text-3xl font-bold text-gray-800 text-center mb-10">
+          الميزات الرئيسية
+        </h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- ميزة 1: إدارة المبيعات -->
+          <div class="p-6 bg-gray-50 rounded-lg shadow-sm text-center">
+            <i class="ph-duotone ph-chart-line text-5xl text-blue-500 mb-4"></i>
+            <h3 class="text-xl font-semibold text-gray-800 mb-2">
+              إدارة المبيعات
+            </h3>
+            <p class="text-gray-600">
+              تتبع مبيعاتك بسهولة وأصدر فواتير احترافية لعملائك.
+            </p>
+          </div>
+
+          <!-- ميزة 2: إدارة المخزون -->
+          <div class="p-6 bg-gray-50 rounded-lg shadow-sm text-center">
+            <i class="ph-duotone ph-package text-5xl text-blue-500 mb-4"></i>
+            <h3 class="text-xl font-semibold text-gray-800 mb-2">
+              إدارة المخزون
+            </h3>
+            <p class="text-gray-600">
+              راقب كميات المنتجات وتلقّ تنبيهات عند اقتراب نفاذها.
+            </p>
+          </div>
+
+          <!-- ميزة 3: تقارير مالية -->
+          <div class="p-6 bg-gray-50 rounded-lg shadow-sm text-center">
+            <i class="ph-duotone ph-file-text text-5xl text-blue-500 mb-4"></i>
+            <h3 class="text-xl font-semibold text-gray-800 mb-2">
+              تقارير مالية
+            </h3>
+            <p class="text-gray-600">
+              احصل على تقارير دقيقة لمراقبة أداء عملك واتخاذ القرارات.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- قسم لقطات الشاشة (يمكنك إضافة المزيد) -->
+      <section class="mb-16">
+        <h2 class="text-3xl font-bold text-gray-800 text-center mb-10">
+          لقطات من التطبيق
+        </h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-8">
+          <img
+            src="images/Welcome_Screen.jpg"
+            alt="لقطة شاشة 1"
+            class="rounded-lg shadow-lg w-full h-auto"
+          />
+          <img
+            src="images/DashBoard_Screen.jpg"
+            alt="لقطة شاشة 2"
+            class="rounded-lg shadow-lg w-full h-auto"
+          />
+        </div>
+      </section>
+
+      <!-- قسم تعليمات التثبيت -->
+      <section class="mb-8">
+        <h2 class="text-3xl font-bold text-gray-800 text-center mb-8">
+          خطوات تثبيت التطبيق
+        </h2>
+        <ol
+          class="list-decimal list-inside space-y-4 text-lg text-gray-700 max-w-3xl mx-auto text-right"
+        >
+          <li class="p-4 bg-gray-50 rounded-lg shadow-sm">
+            <span class="font-semibold text-blue-600">الخطوة 1:</span> انقر على
+            زر "تنزيل التطبيق الآن" أعلاه.
+          </li>
+          <li class="p-4 bg-gray-50 rounded-lg shadow-sm">
+            <span class="font-semibold text-blue-600">الخطوة 2:</span> قد تظهر
+            لك رسالة تحذير أمان. تجاهل هذه الرسالة واختر "التنزيل على أي حال"
+            (Download anyway).
+          </li>
+          <li class="p-4 bg-gray-50 rounded-lg shadow-sm">
+            <span class="font-semibold text-blue-600">الخطوة 3:</span> بعد
+            اكتمال التنزيل، افتح ملف APK لبدء عملية التثبيت.
+          </li>
+          <li class="p-4 bg-gray-50 rounded-lg shadow-sm">
+            <span class="font-semibold text-blue-600">الخطوة 4:</span> إذا لزم
+            الأمر، قم بالسماح بتثبيت التطبيقات من مصادر غير معروفة من إعدادات
+            هاتفك.
+          </li>
+        </ol>
+      </section>
+    </main>
+
+    <footer
+      class="w-full max-w-4xl mx-auto text-center py-6 mt-12 text-gray-500"
+    >
+      <p class="text-sm">&copy; 2024 جميع الحقوق محفوظة لتطبيق Ibex Pro.</p>
+    </footer>
+  </body>
+</html>
